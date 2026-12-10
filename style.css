@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #414c86;
+}
+body{
+    max-height: 100vh;
+    display: grid;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    padding-top: 400px;
+    font-size: 300px;
+    color: rgb(0, 249, 33);
+
+}
+h1 span{
+    color: rgb(230, 2, 93);
+}
+h1 span-1{
+    color: aqua;
+}
+h1 span-2{
+    color: blue;
+}
